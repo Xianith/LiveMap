@@ -1,0 +1,7 @@
+name: Feedback
+description: Anything else you want to say
+labels: [feedback]
+body:
+  - type: textarea
+    attributes: { label: Your feedback }
+    validations: { required: true }

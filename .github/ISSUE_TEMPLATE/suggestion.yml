@@ -1,0 +1,9 @@
+name: Suggestion
+description: An idea for something new, or a change to something that exists
+labels: [suggestion]
+body:
+  - type: textarea
+    attributes: { label: What would you like?, description: Say what you want to be able to do and why. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Where on the site?, description: "The layer, tab or panel this is about, if any.", placeholder: "Radar layer, plane info tag…" }

@@ -1,0 +1,11 @@
+name: Bug report
+description: Something is broken or wrong
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened?, description: What you did, what you expected and what you got instead. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Where on the site?, description: "The layer, tab or panel.", placeholder: "Radar layer, plane info tag…" }
+  - type: input
+    attributes: { label: Browser and device, placeholder: "Chrome on Windows, Safari on iPhone…" }
